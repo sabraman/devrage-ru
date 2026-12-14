@@ -41,7 +41,7 @@ function printHelp(): void {
   console.log(`${c.bold}${c.red}devrage-ru${c.reset} — подсчёт матов (RU + EN) по всем AI-агентам
 
 Использование:
-  bun run src/cli.ts [scan] [опции]
+  bunx devrage-ru [scan] [опции]
 
 Опции:
   --agent, -a <name>   Только один агент (${ADAPTER_NAMES.join(", ")})

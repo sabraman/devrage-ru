@@ -9,15 +9,19 @@
 ## Быстрый старт
 
 ```bash
-git clone https://github.com/sabraman/devrage-ru.git
-cd devrage-ru
-bun run src/cli.ts
+bunx devrage-ru
 ```
 
-Или запуск напрямую с генерацией HTML-отчёта:
+С генерацией standalone HTML-отчёта:
 
 ```bash
-bun run src/cli.ts --html devrage-report.html
+bunx devrage-ru --html devrage-report.html
+```
+
+Или запуск напрямую с GitHub / локально:
+
+```bash
+bunx github:sabraman/devrage-ru
 ```
 
 ## Поддерживаемые агенты
@@ -53,7 +57,7 @@ bun run src/cli.ts --html devrage-report.html
 ## Опции CLI
 
 ```text
-bun run src/cli.ts [scan] [опции]
+bunx devrage-ru [scan] [опции]
 
   --agent, -a <name>   Только один агент (t3code, opencode, codex, cursor, antigravity, zed, cline, claude, amp, pi, goose)
   --lang, -l <mode>    Словарь: all (по умолчанию), ru, en
