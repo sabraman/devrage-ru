@@ -1,5 +1,9 @@
 # devrage-ru
 
+[![npm version](https://img.shields.io/npm/v/devrage-ru?color=e11d48)](https://www.npmjs.com/package/devrage-ru)
+[![Bun](https://img.shields.io/badge/runtime-Bun-f9f1e1?logo=bun&logoColor=000)](https://bun.sh)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+
 Русско-английский CLI-инструмент на **Bun** для подсчёта матов и эмоциональных срывов во всех ваших локальных сессиях AI coding-агентов. Вдохновлён [`gricha/devrage`](https://www.npmjs.com/package/devrage), но с полноценным русским словарём, поддержкой современных баз агентов и кросс-агентной дедупликацией.
 
 - **100% локально** — читает локальные SQLite/JSONL базы в режиме `readonly`, ничего никуда не отправляет.
@@ -18,9 +22,11 @@ bunx devrage-ru
 bunx devrage-ru --html devrage-report.html
 ```
 
-Или запуск напрямую с GitHub / локально:
+Или глобальная установка / запуск с GitHub:
 
 ```bash
+bun add -g devrage-ru
+# или напрямую из репозитория
 bunx github:sabraman/devrage-ru
 ```
 

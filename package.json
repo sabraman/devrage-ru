@@ -1,6 +1,6 @@
 {
   "name": "devrage-ru",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Measure Russian & English developer profanity across local AI coding-agent sessions (Bun CLI inspired by devrage)",
   "type": "module",
   "license": "MIT",
@@ -30,8 +30,7 @@
     "antigravity"
   ],
   "bin": {
-    "devrage-ru": "./src/cli.ts",
-    "devrage": "./src/cli.ts"
+    "devrage-ru": "./src/cli.ts"
   },
   "exports": {
     ".": "./src/index.ts"
