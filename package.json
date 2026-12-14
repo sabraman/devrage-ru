@@ -1,0 +1,52 @@
+{
+  "name": "devrage-ru",
+  "version": "1.0.0",
+  "description": "Measure Russian & English developer profanity across local AI coding-agent sessions (Bun CLI inspired by devrage)",
+  "type": "module",
+  "license": "MIT",
+  "author": "sabraman",
+  "homepage": "https://github.com/sabraman/devrage-ru#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sabraman/devrage-ru.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sabraman/devrage-ru/issues"
+  },
+  "keywords": [
+    "devrage",
+    "bun",
+    "cli",
+    "profanity",
+    "russian",
+    "mat",
+    "coding-agents",
+    "t3code",
+    "opencode",
+    "codex",
+    "cursor",
+    "claude-code",
+    "zed",
+    "antigravity"
+  ],
+  "bin": {
+    "devrage-ru": "./src/cli.ts",
+    "devrage": "./src/cli.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "bun": ">=1.1.0"
+  },
+  "scripts": {
+    "start": "bun run src/cli.ts",
+    "scan": "bun run src/cli.ts scan",
+    "test": "bun test"
+  }
+}
